@@ -1,7 +1,12 @@
+<p align="center">
+<img width="1536" height="732" alt="image" src="https://github.com/user-attachments/assets/d9cef00e-f742-4146-bc1f-e8363e679324" />
+<img width="1536" height="745" alt="image" src="https://github.com/user-attachments/assets/15d95634-30bd-47b4-baa9-93459b55c5a9" />
+</p>
+
 # MARZANNA HUNT
 A fast-paced survival game built for the browser.
 
-# Describtion
+# Description
 The game takes place aboard a collapsing spaceship, where the main character awakens alone and follows a distress beacon emitted from their partner’s mask. As they move through the failing ship, the player encounters alien and monstrous entities that force difficult moral choices—each decision affecting whether the protagonist survives.
 
 # Directions (LocalHost setup) 
